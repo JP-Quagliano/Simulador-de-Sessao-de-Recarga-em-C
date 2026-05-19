@@ -1,0 +1,36 @@
+========================================
+     SIMULADOR DE SESSAO DE RECARGA     
+========================================
+Sistema executado via terminal.
+Potencia fixa do carregador: 7.0 kW
+----------------------------------------
+Tipo de usuario:
+1 - Sem assinatura
+2 - Com assinatura
+Escolha uma opcao: Hora de inicio da recarga (0 a 23): Tempo de recarga em horas (1 a 24): 
+Iniciando sessao de recarga...
+----------------------------------------
+Hora | Energia (kWh) | Tarifa | Custo
+----------------------------------------
+19:00 |          7.00 | R$ 1.02 | R$ 7.14
+20:00 |          7.00 | R$ 1.02 | R$ 7.14
+21:00 |          7.00 | R$ 1.02 | R$ 7.14
+----------------------------------------
+Sessao finalizada.
+
+========================================
+       RELATORIO FINAL DA RECARGA       
+========================================
+Tipo de usuario: Com assinatura
+Desconto aplicado: 15% sobre a tarifa
+Hora de inicio: 19:00
+Hora de fim: 22:00
+Tempo de recarga: 3 hora(s)
+Potencia do carregador: 7.0 kW
+Energia consumida: 21.00 kWh
+Tarifa media aplicada: R$ 1.02 por kWh
+Custo total da sessao: R$ 21.42
+========================================
+
+Deseja simular outra sessao? (s/n): 
+Programa encerrado. Obrigado por utilizar o simulador.
